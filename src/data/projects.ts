@@ -286,6 +286,7 @@ export const certificateCategories: { category: string; items: string[] }[] = [
             'AWS Certified Solutions Architect – Associate',
             'Terraform Associate',
             'Udemy AWS Solutions Architect Associate 2025',
+            'Udemy Linux Foundation Certified Systems Administrator LFCS',
         ],
     },
     {
@@ -339,6 +340,7 @@ const backendCertificatePageOrder = [
     'AWS Certified Solutions Architect – Associate',
     'Terraform Associate',
     'Udemy AWS Solutions Architect Associate 2025',
+    'Udemy Linux Foundation Certified Systems Administrator LFCS',
     'AI Automations and AI Agents with n8n',
     'Anthropic: Agent Skills',
     'Building with the Claude API',
@@ -368,6 +370,7 @@ const fullStackCertificatePageOrder = [
     'AWS Certified Solutions Architect – Associate',
     'Terraform Associate',
     'Udemy AWS Solutions Architect Associate 2025',
+    'Udemy Linux Foundation Certified Systems Administrator LFCS',
     'AI Automations and AI Agents with n8n',
     'Anthropic: Agent Skills',
     'Building with the Claude API',
@@ -427,7 +430,7 @@ export function getCertificatesForRole(role: HireRole): string[] {
 
     switch (role) {
         case 'devops':
-            return all.filter((item) => /aws|terraform|devops/i.test(item));
+            return all.filter((item) => /aws|terraform|devops|linux|lfcs/i.test(item));
         case 'backend':
             return orderByPriorityList(backendCertificatePageOrder, all);
         case 'ai-automation':

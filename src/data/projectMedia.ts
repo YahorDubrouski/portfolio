@@ -398,6 +398,8 @@ export const certificateImages: Record<string, string> = {
     'Terraform Associate': '/projects/certificates/png/Terraform_Associate.png',
     'Udemy AWS Solutions Architect Associate 2025':
         '/projects/certificates/png/Udemy_Ultimate_AWS_Certified_Solutions_Architect_Associate_2025.png',
+    'Udemy Linux Foundation Certified Systems Administrator LFCS':
+        '/projects/certificates/png/Udemy_Linux_Foundation_Certified_Systems_Administrator_LFCS.png',
     'Meta Introduction to Front-End Development':
         '/projects/certificates/png/Meta_Introduction_To_FrontEnd_Development.png',
     'Meta Version Control': '/projects/certificates/png/Meta_Version_Control.png',
