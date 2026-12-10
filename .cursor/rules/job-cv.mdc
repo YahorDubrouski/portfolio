@@ -1,0 +1,21 @@
+---
+description: Local job CV under .local/cv/jobs — the PDF filename is Firstname Lastname - vacancy, ready to attach
+globs: scripts/build-job-cv.ts
+alwaysApply: false
+---
+
+# Job CV filenames
+
+A vacancy CV lives in `.local/cv/jobs/<slug>/` and is not registered on the site.
+
+The PDF that gets generated is the file to send. Name it from the profile, never from the template:
+
+`{Firstname} {Lastname} - {roleTitle}.pdf`
+
+Example: `Yahor Dubrouski - DevOps IaC Engineer.pdf`
+
+- Use the name as printed on the CV and `roleTitle` as the vacancy label.
+- Drop `&` and characters that are illegal in filenames (`\ / : * ? " < > |`).
+- Do not put `classic`, the slug, or the template id in the filename.
+- Give the HTML preview the same basename.
+- After a rebuild, delete older `.pdf` / `.html` in that folder so only the send-ready pair remains.

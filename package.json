@@ -8,7 +8,8 @@
     "preview": "astro preview",
     "test:e2e": "playwright test",
     "cv:build-pdfs": "tsx scripts/build-cv-pdfs.ts",
-    "cv:regenerate-pdf": "tsx scripts/regenerate-cv-pdf.ts"
+    "cv:regenerate-pdf": "tsx scripts/regenerate-cv-pdf.ts",
+    "cv:build-job": "tsx scripts/build-job-cv.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

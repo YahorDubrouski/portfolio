@@ -7,6 +7,9 @@ test-results
 
 # Local-only: iteration plans, agent notes, drafts (not committed)
 .local/
+
+# Created only while scripts/build-job-cv.ts renders a local job CV
+src/pages/cv-job-preview.astro
 .tmp*
 .cursor/rules/local-*
 
