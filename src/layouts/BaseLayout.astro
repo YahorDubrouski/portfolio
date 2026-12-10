@@ -24,12 +24,26 @@ const canonicalUrl = getCanonicalUrl(Astro.url.pathname, siteOrigin);
 const hreflangAlternates = getHreflangAlternates(Astro.url.pathname, siteOrigin);
 const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 const imageUrl = image && siteOrigin ? new URL(image, siteOrigin).href : undefined;
+const gtmIdRaw = import.meta.env.PUBLIC_GTM_ID;
+const gtmId = typeof gtmIdRaw === 'string' && /^GTM-[A-Z0-9]+$/.test(gtmIdRaw) ? gtmIdRaw : undefined;
 ---
 <!doctype html>
 <html lang={locale}>
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        {
+            gtmId && (
+                <>
+                    <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}></script>
+                    <script is:inline>
+                        window.dataLayer = window.dataLayer || [];
+                        function gtag(){dataLayer.push(arguments);}
+                        gtag('js', new Date());
+                    </script>
+                </>
+            )
+        }
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <meta name="description" content={pageDescription} />
         <meta name="robots" content="index, follow" />
