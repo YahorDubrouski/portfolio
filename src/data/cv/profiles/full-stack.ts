@@ -28,7 +28,7 @@ export const fullStackProfile: CvDocument = {
         },
         {
             label: 'Cloud & Delivery',
-            items: ['AWS', 'CI/CD', 'Docker', 'QA Automation'],
+            items: ['AWS', 'CI/CD', 'Docker', 'Kubernetes', 'QA Automation'],
         },
     ],
     languages: [
@@ -122,6 +122,7 @@ export const fullStackProfile: CvDocument = {
         'AWS Certified Solutions Architect - Associate certificate',
         'Adobe Certified Professional Adobe Commerce Developer',
         'Terraform Associate',
+        'Udemy Certified Kubernetes Administrator (CKA) with Practice Tests',
         'Enterprise Patterns',
         'GOF And Grasp Design Patterns',
         'QA Automation Diploma',

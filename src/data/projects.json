@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Public site project catalog — curated copy, not the AI agent cache.",
-  "updated_at": "2026-07-19T18:42:03Z",
+  "updated_at": "2026-12-31T01:52:27Z",
   "sync_note": "Populate from ai-agents/database/projects.cache.json only when explicitly updating site content — never import cache at runtime.",
   "projects": [
     {
@@ -23,7 +23,8 @@
           "n8n",
           "git",
           "claude-api",
-          "mcp"
+          "mcp",
+          "kubernetes"
         ],
         "databases": []
       },
@@ -31,6 +32,7 @@
         "AWS Certified Solutions Architect – Associate",
         "Terraform Associate",
         "Udemy AWS Solutions Architect Associate 2025",
+        "Udemy Certified Kubernetes Administrator CKA",
         "Udemy Linux Foundation Certified Systems Administrator LFCS",
         "Meta Introduction to Front-End Development",
         "Meta Version Control",
@@ -58,6 +60,7 @@
       "competencies": [
         "AWS cloud",
         "Terraform IaC",
+        "Kubernetes",
         "frontend development",
         "Magento/Adobe Commerce",
         "design patterns",
@@ -79,6 +82,8 @@
         "credentials",
         "aws",
         "terraform",
+        "kubernetes",
+        "cka",
         "magento",
         "n8n",
         "anthropic"
@@ -2087,6 +2092,104 @@
       "related_projects": [
         "ai-planner",
         "arch-decisions"
+      ],
+      "sub_project_ids": []
+    },
+    {
+      "id": "kubernetes-cluster-showcase",
+      "type": "project",
+      "parent_collection": null,
+      "name": "Kubernetes Cluster Showcase",
+      "summary": "Documented Minikube cluster for the Laravel AIDesk Mini API: Helm charts for API, Horizon worker, MySQL, and Redis, Gateway HTTPS, CPU HPA, NetworkPolicy, Grafana logs and metrics, and Headlamp.",
+      "technologies": {
+        "languages": [
+          "php"
+        ],
+        "frameworks": [
+          "laravel"
+        ],
+        "cloud": [],
+        "tools": [
+          "kubernetes",
+          "helm",
+          "minikube",
+          "docker",
+          "gateway-api",
+          "envoy-gateway",
+          "prometheus",
+          "loki",
+          "fluent-bit",
+          "grafana",
+          "headlamp"
+        ],
+        "databases": [
+          "mysql",
+          "redis"
+        ]
+      },
+      "features": [
+        "Helm umbrella chart for API, worker, MySQL, and Redis",
+        "HTTPS through Gateway API and HTTPRoute",
+        "CPU HorizontalPodAutoscaler for the API",
+        "MySQL and Redis StatefulSets with PVCs",
+        "NetworkPolicy between aidesk and observability namespaces",
+        "Laravel migration Job before API pods become ready",
+        "Fluent Bit DaemonSet, Loki, Prometheus, and Grafana",
+        "Headlamp cluster UI"
+      ],
+      "architecture": "Browser → Gateway HTTPS → API Service/Deployment/HPA; worker consumes Redis; MySQL and Redis on StatefulSets; observability namespace collects logs and metrics.",
+      "problems_solved": [
+        "Shows a typical backend on Kubernetes with deploy, data, networking, scaling, and observability in one documented Minikube lab."
+      ],
+      "use_cases": [
+        "Kubernetes portfolio",
+        "Helm backend template",
+        "Gateway API HTTPS example",
+        "Grafana logs and metrics for app pods"
+      ],
+      "when_to_use": "Use when discussing Kubernetes Helm charts, Gateway HTTPS, HPA, NetworkPolicy, or Grafana on Minikube.",
+      "competencies": [
+        "Kubernetes",
+        "Helm"
+      ],
+      "design_patterns": [
+        "umbrella Helm chart with subcharts",
+        "namespace isolation",
+        "StatefulSet for databases",
+        "DaemonSet log collector"
+      ],
+      "best_practices": [
+        "liveness and readiness probes",
+        "secrets in gitignored values.secret.yaml",
+        "HTTP to HTTPS redirect",
+        "retain StorageClass for local PVCs",
+        "NetworkPolicy instead of open cluster traffic",
+        "install and check docs"
+      ],
+      "keywords": [
+        "kubernetes",
+        "k8s",
+        "helm",
+        "minikube",
+        "hpa",
+        "networkpolicy",
+        "grafana",
+        "gateway-api"
+      ],
+      "trade_offs": [
+        "Local Minikube lab, not a production multi-node cluster",
+        "MySQL and Redis run in-cluster on PVCs rather than managed cloud databases"
+      ],
+      "audience": [
+        "DevOps engineers",
+        "platform engineers",
+        "backend engineers moving to Kubernetes"
+      ],
+      "complexity": "high",
+      "related_projects": [
+        "aidesk-mini",
+        "devops-portfolio",
+        "certificates"
       ],
       "sub_project_ids": []
     }

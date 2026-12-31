@@ -23,13 +23,17 @@ export const devopsLandingConfig: RoleLandingConfig = {
     projectIds: [
         'terraform-aws-infrastructure',
         'aws-scalable-web-application',
-        'jenkins-database-backup-pipelines',
+        'kubernetes-cluster-showcase',
         'terraform-ci-cd',
     ],
     projectsPageSections: [
         {
             key: 'flagship',
-            projectIds: ['devops-portfolio', 'terraform-aws-infrastructure'],
+            projectIds: [
+                'devops-portfolio',
+                'terraform-aws-infrastructure',
+                'kubernetes-cluster-showcase',
+            ],
         },
         {
             key: 'awsPatterns',
@@ -41,7 +45,12 @@ export const devopsLandingConfig: RoleLandingConfig = {
         },
         {
             key: 'iacCiCd',
-            projectIds: ['terraform-ci-cd', 'jenkins-database-backup-pipelines', 'ci-showcase'],
+            projectIds: [
+                'terraform-ci-cd',
+                'kubernetes-cluster-showcase',
+                'jenkins-database-backup-pipelines',
+                'ci-showcase',
+            ],
         },
     ],
     integrationCategoryIds: ['infrastructure-devops', 'observability', 'data-stores'],

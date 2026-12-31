@@ -34,7 +34,7 @@ const minProjectsByGroup: Record<TechnologyFilterGroupKey, number> = {
 };
 
 /** Single-project tags that should still appear (outcome proof or flagship stack). */
-const alwaysShowFilterSlugs = new Set(['auto-scaling', 'redis', 'gitlab-ci']);
+const alwaysShowFilterSlugs = new Set(['auto-scaling', 'redis', 'gitlab-ci', 'kubernetes']);
 
 /** Excluded from filter chips — still on project cards and matchable via URL if needed. */
 const hiddenFilterSlugs = new Set(['typescript', 'flask']);
@@ -134,6 +134,7 @@ const groupsHiddenByDefault = new Set<TechnologyFilterGroupKey>(['libraries']);
 const filterSlugPriority: Record<TechnologyFilterGroupKey, string[]> = {
     tools: [
         'terraform',
+        'kubernetes',
         'docker',
         'github-actions',
         'jenkins',

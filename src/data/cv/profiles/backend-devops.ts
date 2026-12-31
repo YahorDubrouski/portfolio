@@ -24,7 +24,7 @@ export const backendDevopsProfile: CvDocument = {
         },
         {
             label: 'DevOps & Cloud',
-            items: ['AWS', 'Terraform', 'Docker', 'Jenkins'],
+            items: ['AWS', 'Terraform', 'Kubernetes', 'Docker', 'Jenkins'],
         },
         {
             label: 'Frontend',
@@ -38,7 +38,7 @@ export const backendDevopsProfile: CvDocument = {
         'German – Intermediate',
     ],
     summary:
-        'Experienced Backend Developer with strong DevOps expertise and over 6 years of hands-on experience delivering scalable web applications and infrastructure. Specializes in Laravel, microservices, AWS, CI/CD, and high-performance backend systems. Known for clean architecture, automation mindset, and deep involvement in system reliability, infrastructure migration, and development process optimization.',
+        'Experienced Backend Developer with strong DevOps expertise and over 6 years of hands-on experience delivering scalable web applications and infrastructure. Specializes in Laravel, microservices, AWS, Kubernetes, CI/CD, and high-performance backend systems. Known for clean architecture, automation mindset, and deep involvement in system reliability, infrastructure migration, and development process optimization.',
     experience: [
         {
             title: 'Senior Backend Developer / DevOps',
@@ -154,6 +154,7 @@ export const backendDevopsProfile: CvDocument = {
         'AWS Certified Solutions Architect - Associate certificate',
         'Adobe Certified Professional Adobe Commerce Developer',
         'Terraform Associate',
+        'Udemy Certified Kubernetes Administrator (CKA) with Practice Tests',
         'Enterprise Patterns',
         'GOF And Grasp Design Patterns',
         'QA Automation Diploma',

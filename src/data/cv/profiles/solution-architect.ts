@@ -20,7 +20,7 @@ export const solutionArchitectProfile: CvDocument = {
     skillGroups: [
         {
             label: 'Architecture & Cloud',
-            items: ['AWS', 'Terraform', 'Docker', 'Microservices', 'Cloudflare'],
+            items: ['AWS', 'Terraform', 'Kubernetes', 'Docker', 'Microservices', 'Cloudflare'],
         },
         {
             label: 'Integration & Data',
@@ -38,7 +38,7 @@ export const solutionArchitectProfile: CvDocument = {
         'German – Intermediate',
     ],
     summary:
-        'Solution Architect with 6+ years designing scalable platforms across e-commerce, SaaS, and B2B marketing infrastructure. AWS Certified Solutions Architect who bridges business goals and technical delivery — microservices decomposition, cloud migration, integration architecture, and cost-aware system design. Known for zero-downtime migrations, fault-tolerant integration patterns, and turning complex multi-system landscapes into maintainable, observable platforms.',
+        'Solution Architect with 6+ years designing scalable platforms across e-commerce, SaaS, and B2B marketing infrastructure. AWS Certified Solutions Architect and CKA who bridges business goals and technical delivery — microservices decomposition, cloud migration, integration architecture, and cost-aware system design. Known for zero-downtime migrations, fault-tolerant integration patterns, and turning complex multi-system landscapes into maintainable, observable platforms.',
     experience: [
         {
             title: 'Solution Architect / Technical Lead',
@@ -126,6 +126,7 @@ export const solutionArchitectProfile: CvDocument = {
     certificates: [
         'AWS Certified Solutions Architect - Associate',
         'Terraform Associate',
+        'Udemy Certified Kubernetes Administrator (CKA) with Practice Tests',
         'Enterprise Patterns',
         'GOF And Grasp Design Patterns',
         'Adobe Certified Professional Adobe Commerce Developer',

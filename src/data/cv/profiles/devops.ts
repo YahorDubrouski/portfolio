@@ -20,7 +20,7 @@ export const devopsProfile: CvDocument = {
     skillGroups: [
         {
             label: 'Cloud',
-            items: ['AWS', 'Terraform', 'DigitalOcean', 'Cloudflare'],
+            items: ['AWS', 'Terraform', 'Kubernetes', 'DigitalOcean', 'Cloudflare'],
         },
         {
             label: 'CI/CD & Deployment',
@@ -38,7 +38,7 @@ export const devopsProfile: CvDocument = {
         'German – Intermediate',
     ],
     summary:
-        'DevOps and cloud engineer with 6+ years owning CI/CD, container platforms, and production infrastructure. AWS Certified Solutions Architect and HashiCorp Terraform Associate — builds IaC modules, multi-environment pipelines, and observable systems that survive traffic spikes. Known for Terraform-backed AWS infrastructure and CI/CD pipelines with unit, integration, and UI tests — enabling production deploys at any time.',
+        'DevOps and cloud engineer with 6+ years owning CI/CD, container platforms, and production infrastructure. AWS Certified Solutions Architect, HashiCorp Terraform Associate, and CKA — builds IaC modules, Kubernetes clusters, multi-environment pipelines, and observable systems that survive traffic spikes. Known for Terraform-backed AWS infrastructure and CI/CD pipelines with unit, integration, and UI tests — enabling production deploys at any time.',
     experience: [
         {
             title: 'Senior DevOps Engineer / Platform Engineer',
@@ -112,6 +112,7 @@ export const devopsProfile: CvDocument = {
     certificates: [
         'AWS Certified Solutions Architect - Associate',
         'HashiCorp Terraform Associate',
+        'Udemy Certified Kubernetes Administrator (CKA) with Practice Tests',
         'QA Automation Diploma',
         'Enterprise Patterns',
         'GOF And Grasp Design Patterns',

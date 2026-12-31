@@ -492,12 +492,12 @@ const en: SiteTranslations = {
         },
         devops: {
             title: 'DevOps & Cloud',
-            subtitle: 'AWS, Terraform, CI/CD, and reliable infrastructure',
+            subtitle: 'AWS, Terraform, Kubernetes, CI/CD, and reliable infrastructure',
             intro: 'Cloud and platform work with IaC, pipelines, observability, and cost-aware architecture.',
             cvLabel: 'DevOps & Cloud CV',
             landing: {
                 heroIdentityLine: 'Yahor Dubrouski · DevOps & Cloud Engineer',
-                heroHeadline: 'AWS, Terraform, and CI/CD — infrastructure built to scale under real load.',
+                heroHeadline: 'AWS, Terraform, and Kubernetes — infrastructure built to scale under real load.',
                 proofItems: [
                     { label: 'AWS Certified Solutions Architect', linkCertificates: true },
                     { label: 'HashiCorp Terraform Associate', linkCertificates: true },
@@ -509,7 +509,7 @@ const en: SiteTranslations = {
                     'Client feedback on infrastructure delivery, pipelines, and cloud migrations.',
                 reviewsPageTitle: 'DevOps reviews',
                 projectsSubtitle:
-                    'Terraform modules, AWS patterns, Jenkins pipelines, and Docker workflows.',
+                    'Terraform modules, AWS patterns, Kubernetes cluster setup, Jenkins pipelines, and Docker workflows.',
                 projectsPageTitle: 'DevOps projects',
                 integrationsSubtitle:
                     'Cloud platforms, observability stacks, and data stores from production integrations.',

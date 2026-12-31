@@ -30,6 +30,8 @@ export const githubUrls: Record<string, string> = {
     'jenkins-database-backup-pipelines': 'https://github.com/YahorDubrouski/jenkins-database-backup-pipelines',
     'terraform-aws-infrastructure': 'https://github.com/YahorDubrouski/terraform-aws-infrastructure',
     'terraform-ci-cd': 'https://github.com/YahorDubrouski/terraform-ci-cd',
+    'kubernetes-cluster-showcase':
+        'https://github.com/YahorDubrouski/kubernetes-cluster-showcase',
 };
 
 export function getGitHubUrl(projectId: string): string | undefined {

@@ -229,7 +229,7 @@ test('certificates page shows credential images', async ({ page }) => {
 test('capabilities page filters skill proofs in URL', async ({ page }) => {
     await page.goto('/capabilities');
     await expect(page.getByRole('heading', { name: 'Skill proofs' })).toBeVisible();
-    await expect(page.locator('.skill-proof-item')).toHaveCount(10);
+    await expect(page.locator('.skill-proof-item')).toHaveCount(11);
 
     await page.locator('#skill-filters').getByRole('button', { name: 'Docker', exact: true }).click();
     await expect(page).toHaveURL(/skills=docker/);
@@ -238,6 +238,12 @@ test('capabilities page filters skill proofs in URL', async ({ page }) => {
 
     await page.locator('#skill-filters').getByRole('button', { name: 'Jenkins', exact: true }).click();
     await expect(page.locator('.skill-proof-item:not(.hidden)')).toHaveCount(2);
+
+    await page.goto('/capabilities');
+    await page.locator('#skill-filters').getByRole('button', { name: 'Kubernetes', exact: true }).click();
+    await expect(page).toHaveURL(/skills=kubernetes/);
+    await expect(page.locator('.skill-proof-item:not(.hidden)')).toHaveCount(1);
+    await expect(page.getByRole('heading', { name: 'Kubernetes · Helm', exact: true })).toBeVisible();
 
     await page.goto('/capabilities');
     await page.locator('#skill-filters').getByRole('button', { name: 'AWS', exact: true }).click();

@@ -390,6 +390,39 @@ const media = {
             ],
         },
     ],
+    'kubernetes-cluster-showcase': [
+        {
+            title: 'Architecture',
+            items: [
+                {
+                    src: '/projects/kubernetes-cluster-showcase/docs/diagrams/architecture.png',
+                    alt: 'AIDesk Mini on Minikube: Gateway HTTPS, API, worker, MySQL, Redis, and observability',
+                    caption: 'Helm stack, Gateway HTTPS, StatefulSets, HPA, Grafana, and Headlamp.',
+                    kind: 'diagram',
+                },
+            ],
+        },
+        {
+            title: 'Cluster UI and Grafana',
+            items: [
+                {
+                    src: '/projects/kubernetes-cluster-showcase/docs/screenshots/headlamp-aidesk-pods.png',
+                    alt: 'Headlamp: three api replicas, worker, mysql, and redis pods in namespace aidesk',
+                    kind: 'screenshot',
+                },
+                {
+                    src: '/projects/kubernetes-cluster-showcase/docs/screenshots/grafana-aidesk.png',
+                    alt: 'Grafana AIDesk dashboard: CPU, memory, and restarts',
+                    kind: 'screenshot',
+                },
+                {
+                    src: '/projects/kubernetes-cluster-showcase/docs/screenshots/grafana-logs-services.png',
+                    alt: 'Grafana Logs Drilldown: api logs for sentry-demo, with container, pod, and service labels',
+                    kind: 'screenshot',
+                },
+            ],
+        },
+    ],
 } satisfies Record<string, ProjectMediaGroup[]>;
 
 export const certificateImages: Record<string, string> = {
@@ -398,6 +431,8 @@ export const certificateImages: Record<string, string> = {
     'Terraform Associate': '/projects/certificates/png/Terraform_Associate.png',
     'Udemy AWS Solutions Architect Associate 2025':
         '/projects/certificates/png/Udemy_Ultimate_AWS_Certified_Solutions_Architect_Associate_2025.png',
+    'Udemy Certified Kubernetes Administrator CKA':
+        '/projects/certificates/png/Udemy_Certified_Kubernetes_Administrator_CKA.png',
     'Udemy Linux Foundation Certified Systems Administrator LFCS':
         '/projects/certificates/png/Udemy_Linux_Foundation_Certified_Systems_Administrator_LFCS.png',
     'Meta Introduction to Front-End Development':
@@ -473,6 +508,11 @@ const projectCardThumbnails: Record<string, ProjectMediaItem> = {
         src: '/projects/yahor-portfolio/homepage.png',
         alt: 'Yahor Dubrouski portfolio homepage — hero, proof sections, and hire funnels',
         kind: 'screenshot',
+    },
+    'kubernetes-cluster-showcase': {
+        src: '/projects/kubernetes-cluster-showcase/docs/diagrams/architecture.png',
+        alt: 'AIDesk Mini on Minikube: Gateway HTTPS, API, worker, MySQL, Redis, and observability',
+        kind: 'diagram',
     },
 };
 

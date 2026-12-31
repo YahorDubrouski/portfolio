@@ -122,6 +122,7 @@ export const projectSections: ProjectSection[] = [
             'aidesk-mini',
             'arch-decisions',
             'terraform-aws-infrastructure',
+            'kubernetes-cluster-showcase',
         ],
     },
     {
@@ -136,6 +137,7 @@ export const projectSections: ProjectSection[] = [
         key: 'iacCiCd',
         projectIds: [
             'terraform-ci-cd',
+            'kubernetes-cluster-showcase',
             'jenkins-database-backup-pipelines',
             'ci-showcase',
         ],
@@ -286,6 +288,7 @@ export const certificateCategories: { category: string; items: string[] }[] = [
             'AWS Certified Solutions Architect – Associate',
             'Terraform Associate',
             'Udemy AWS Solutions Architect Associate 2025',
+            'Udemy Certified Kubernetes Administrator CKA',
             'Udemy Linux Foundation Certified Systems Administrator LFCS',
         ],
     },
@@ -340,6 +343,7 @@ const backendCertificatePageOrder = [
     'AWS Certified Solutions Architect – Associate',
     'Terraform Associate',
     'Udemy AWS Solutions Architect Associate 2025',
+    'Udemy Certified Kubernetes Administrator CKA',
     'Udemy Linux Foundation Certified Systems Administrator LFCS',
     'AI Automations and AI Agents with n8n',
     'Anthropic: Agent Skills',
@@ -370,6 +374,7 @@ const fullStackCertificatePageOrder = [
     'AWS Certified Solutions Architect – Associate',
     'Terraform Associate',
     'Udemy AWS Solutions Architect Associate 2025',
+    'Udemy Certified Kubernetes Administrator CKA',
     'Udemy Linux Foundation Certified Systems Administrator LFCS',
     'AI Automations and AI Agents with n8n',
     'Anthropic: Agent Skills',
@@ -430,7 +435,7 @@ export function getCertificatesForRole(role: HireRole): string[] {
 
     switch (role) {
         case 'devops':
-            return all.filter((item) => /aws|terraform|devops|linux|lfcs/i.test(item));
+            return all.filter((item) => /aws|terraform|devops|linux|lfcs|kubernetes|cka/i.test(item));
         case 'backend':
             return orderByPriorityList(backendCertificatePageOrder, all);
         case 'ai-automation':
