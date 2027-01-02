@@ -15,6 +15,7 @@ import { resolveRoleLanding, hasRoleCertificatesPage, hasRoleIntegrationsPage, h
 import { localizedPath } from '../i18n/paths';
 import { getPageTitle, type HireRole, type SiteTranslations } from '../i18n/translations/site';
 import type { Locale } from '../i18n/locales';
+import { emailContactHref } from '../data/contactLinks';
 
 interface Props {
     locale: Locale;
@@ -29,7 +30,8 @@ const roleCertificatesTotal = getCertificatesForRole(landing.role).length;
 const showAllCertificatesLink =
     hasRoleCertificatesPage(landing.role) && roleCertificatesTotal > landing.certificates.length;
 
-const telegramUrl = 'https://t.me/YahorDubrouski';
+const ctaHref = emailContactHref;
+const ctaLabel = t.home.heroCtaEmail;
 const projectsHref = hasRoleProjectsPage(landing.role)
     ? localizedPath(getRoleProjectsPath(landing.role)!, locale)
     : localizedPath('/projects', locale);
@@ -64,7 +66,7 @@ const heroProofBadges = landing.copy.proofItems.map((item) => ({
         photoAlt="Yahor Dubrouski"
     >
         <div slot="actions">
-            <CTAButton href={telegramUrl} label={t.home.heroCtaTelegram} />
+            <CTAButton href={ctaHref} label={ctaLabel} />
         </div>
     </Hero>
 
@@ -147,7 +149,7 @@ const heroProofBadges = landing.copy.proofItems.map((item) => ({
     <HomeClosingCta
         title={landing.copy.closingTitle}
         body={landing.copy.closingBody}
-        telegramHref={telegramUrl}
-        telegramLabel={t.home.heroCtaTelegram}
+        telegramHref={ctaHref}
+        telegramLabel={ctaLabel}
     />
 </BaseLayout>

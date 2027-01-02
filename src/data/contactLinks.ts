@@ -30,15 +30,17 @@ export const contactLinks = [
 
 export const headerContactLinks = contactLinks.filter((link) => link.inHeader);
 export const footerContactLinks = contactLinks;
+export const emailContactHref =
+    contactLinks.find((link) => link.id === 'email')?.href ?? 'mailto:yahordubrouski@gmail.com';
 
-export type CvAudience = 'backend' | 'full-stack' | 'devops' | 'ai-automation' | 'default';
+export type CvAudience = 'backend' | 'full-stack' | 'devops' | 'ai-automation' | 'solution-architect' | 'default';
 
 export const cvLinks = [
     {
         id: 'solution-architect',
         label: 'Solution Architect CV',
         href: '/cv/solution-architect',
-        audiences: ['default'] as const,
+        audiences: ['solution-architect', 'default'] as const,
     },
     {
         id: 'devops',
@@ -71,6 +73,7 @@ export function resolveCvAudience(pathname: string): CvAudience {
         if (role === 'backend') return 'backend';
         if (role === 'full-stack') return 'full-stack';
         if (role === 'ai-automation') return 'ai-automation';
+        if (role === 'solution-architect') return 'solution-architect';
     }
 
     return 'default';

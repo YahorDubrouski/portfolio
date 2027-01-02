@@ -406,6 +406,7 @@ export function getFilterGroupOrderForRole(
 ): readonly TechnologyFilterGroupKey[] {
     switch (role) {
         case 'devops':
+        case 'solution-architect':
             return devopsFilterGroupOrder;
         case 'backend':
             return backendFilterGroupOrder;

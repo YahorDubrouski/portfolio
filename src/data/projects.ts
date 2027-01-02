@@ -215,6 +215,7 @@ const roleKeywords: Record<HireRole, string[]> = {
     'full-stack': ['full stack', 'monorepo', 'react', 'laravel', 'express'],
     devops: ['devops', 'terraform', 'aws', 'ci/cd', 'docker', 'jenkins'],
     'ai-automation': ['ai', 'n8n', 'mcp', 'openai', 'automation', 'agent'],
+    'solution-architect': ['architecture', 'aws', 'terraform', 'kubernetes', 'integration'],
 };
 
 function projectMatchesRole(project: CachedProject, role: HireRole): boolean {
@@ -394,6 +395,21 @@ const fullStackCertificateCategoryOrder = [
     'Languages',
 ];
 
+const solutionArchitectCertificatePageOrder = [
+    'AWS Certified Solutions Architect – Associate',
+    'Terraform Associate',
+    'Enterprise Patterns',
+    'Udemy Certified Kubernetes Administrator CKA',
+    'GOF and GRASP Design Patterns',
+    'Adobe Certified Professional – Adobe Commerce Developer',
+];
+
+const solutionArchitectCertificateCategoryOrder = [
+    'DevOps / Cloud',
+    'Architecture / Design Patterns',
+    'Backend',
+];
+
 function orderByPriorityList(priority: string[], items: string[]): string[] {
     const prioritized = priority.filter((item) => items.includes(item));
     const remainder = items.filter((item) => !priority.includes(item));
@@ -427,6 +443,12 @@ export function getCertificateCategoriesForRole(role: HireRole): { category: str
             .filter((group): group is { category: string; items: string[] } => Boolean(group));
     }
 
+    if (role === 'solution-architect') {
+        groups = solutionArchitectCertificateCategoryOrder
+            .map((category) => groups.find((group) => group.category === category))
+            .filter((group): group is { category: string; items: string[] } => Boolean(group));
+    }
+
     return groups;
 }
 
@@ -442,6 +464,8 @@ export function getCertificatesForRole(role: HireRole): string[] {
             return all.filter((item) => /ai|n8n|anthropic|mcp|claude/i.test(item));
         case 'full-stack':
             return orderByPriorityList(fullStackCertificatePageOrder, all);
+        case 'solution-architect':
+            return solutionArchitectCertificatePageOrder.filter((item) => all.includes(item));
         default:
             return all.slice(0, 6);
     }

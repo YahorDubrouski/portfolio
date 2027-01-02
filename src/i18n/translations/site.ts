@@ -1,7 +1,7 @@
 import type { Locale } from '../locales';
 import type { RoleLandingCopy } from '../../data/roleLanding/types';
 
-export type HireRole = 'backend' | 'full-stack' | 'devops' | 'ai-automation';
+export type HireRole = 'backend' | 'full-stack' | 'devops' | 'ai-automation' | 'solution-architect';
 
 export interface SiteTranslations {
     meta: {
@@ -78,6 +78,7 @@ export interface SiteTranslations {
             string
         >;
         heroCtaTelegram: string;
+        heroCtaEmail: string;
         heroCtaProjects: string;
         heroCtaWorkWithMe: string;
         principlesTitle: string;
@@ -265,6 +266,7 @@ const en: SiteTranslations = {
             'ai-automation': 'AI & automation',
         },
         heroCtaTelegram: 'Message on Telegram',
+        heroCtaEmail: 'Contact me',
         heroCtaProjects: 'See projects',
         heroCtaWorkWithMe: 'Work with me',
         principlesTitle: 'How I work',
@@ -289,7 +291,7 @@ const en: SiteTranslations = {
         ],
         closingTitle: 'Ready to ship something reliable?',
         closingBody:
-            'Tell me what you need — scope, timeline, and stack. I reply quickly on Telegram.',
+            'Tell me what you need — scope, timeline, and stack. I reply quickly by email.',
         principles: [
             'Small iterations — a visible portion of progress every day.',
             'Crystal-clear business and task definitions in writing. I start work only after critical questions are answered — to guarantee client satisfaction.',
@@ -435,7 +437,7 @@ const en: SiteTranslations = {
                 ],
                 closingTitle: 'Need Laravel APIs and integrations that scale?',
                 closingBody:
-                    'Tell me your stack, scope, and timeline — I reply quickly on Telegram.',
+                    'Tell me your stack, scope, and timeline — I reply quickly by email.',
             },
         },
         'full-stack': {
@@ -487,7 +489,7 @@ const en: SiteTranslations = {
                 ],
                 closingTitle: 'Need a full-stack engineer who ships end to end?',
                 closingBody:
-                    'Tell me your stack, scope, and timeline — I reply quickly on Telegram.',
+                    'Tell me your stack, scope, and timeline — I reply quickly by email.',
             },
         },
         devops: {
@@ -539,7 +541,7 @@ const en: SiteTranslations = {
                 ],
                 closingTitle: 'Need reliable cloud and CI/CD?',
                 closingBody:
-                    'Tell me your stack, constraints, and timeline — I reply quickly on Telegram.',
+                    'Tell me your stack, constraints, and timeline — I reply quickly by email.',
             },
         },
         'ai-automation': {
@@ -547,6 +549,54 @@ const en: SiteTranslations = {
             subtitle: 'n8n, MCP, OpenAI integrations, and workflow design',
             intro: 'Practical automation that connects Telegram, Notion, Confluence, and AI services into reliable workflows.',
             cvLabel: 'Full Stack Developer CV',
+        },
+        'solution-architect': {
+            title: 'Solution Architect',
+            subtitle: 'AWS architecture, integrations, and system decisions',
+            intro:
+                'Solution architecture for AWS systems, integrations, and decisions a team can ship from an approved plan.',
+            cvLabel: 'Solution Architect CV',
+            landing: {
+                heroIdentityLine: 'Yahor Dubrouski · Solution Architect',
+                heroHeadline: 'Design and deliver AWS architecture, integrations, and system decisions.',
+                proofItems: [
+                    { label: 'AWS Certified Solutions Architect', linkCertificates: true },
+                    { label: 'HashiCorp Terraform Associate', linkCertificates: true },
+                ],
+                outcomesSubtitle: 'Scaling, integrations, and cost results under real load.',
+                outcomesPageTitle: 'Solution architect outcomes',
+                reviewsSubtitle: 'Client and stakeholder feedback on architecture and integrations.',
+                reviewsPageTitle: 'Solution architect reviews',
+                projectsSubtitle: 'AWS infrastructure, scaling patterns, and architecture decisions.',
+                projectsPageTitle: 'Solution architect projects',
+                integrationsSubtitle: 'Cloud, CRM, billing, and data stores from production architecture work.',
+                integrationsPageTitle: 'Solution architect integrations',
+                certificatesPageTitle: 'Solution architect certificates',
+                certificatesTitle: 'Certificates',
+                principlesTitle: 'How I deliver architecture work',
+                principlesSubtitle:
+                    'Business needs first, then a plan you approve, then small steps with visible progress.',
+                principles: [
+                    {
+                        title: 'Analyze the business needs',
+                        body: 'Start with what the business must achieve, the data it owns, and the limits of the team. Then choose services, boundaries, and cloud options.',
+                    },
+                    {
+                        title: 'Decompose and plan for approval',
+                        body: 'Break the work into steps, write how it will be done, and send the plan for approval. The written plan is ready before build starts.',
+                    },
+                    {
+                        title: 'Small iterations, visible progress',
+                        body: 'Ship one piece at a time. You see a real result and progress every day.',
+                    },
+                    {
+                        title: 'Re-check at every step',
+                        body: 'Before the next step, verify that the current piece works. Each stage is confirmed before the next one starts.',
+                    },
+                ],
+                closingTitle: 'Need architecture that fits the business?',
+                closingBody: 'Tell me the business goal, current stack, and timeline. I reply quickly by email.',
+            },
         },
     },
     footer: {

@@ -5,7 +5,7 @@ import type { Locale } from '../i18n/locales';
 import type { HireRole } from '../i18n/translations/site';
 import { getRoleCertificatesPath, getRoleOutcomesPath, getRoleProjectsPath, getRoleReviewsPath, getRoleLandingConfig, hasRoleProjectsPage } from './roleLanding';
 
-const hireRoles = new Set<HireRole>(['backend', 'full-stack', 'devops', 'ai-automation']);
+const hireRoles = new Set<HireRole>(['backend', 'full-stack', 'devops', 'ai-automation', 'solution-architect']);
 
 export function getHireRoleFromPath(pathname: string): HireRole | null {
     const normalized = pathname.replace(/^\/ru/, '') || '/';

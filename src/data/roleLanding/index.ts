@@ -13,6 +13,7 @@ import type { Review } from '../reviews';
 import { backendLandingConfig } from './roles/backend';
 import { devopsLandingConfig } from './roles/devops';
 import { fullStackLandingConfig } from './roles/full-stack';
+import { solutionArchitectLandingConfig } from './roles/solution-architect';
 import type { RoleLandingConfig, RoleLandingCopy } from './types';
 
 export type { RoleLandingConfig, RoleLandingCopy, RoleLandingPrinciple, RoleLandingProofItem } from './types';
@@ -36,6 +37,7 @@ const roleLandingRegistry = {
     backend: backendLandingConfig,
     devops: devopsLandingConfig,
     'full-stack': fullStackLandingConfig,
+    'solution-architect': solutionArchitectLandingConfig,
 } as const satisfies Partial<Record<HireRole, RoleLandingConfig>>;
 
 export type RoleWithLanding = keyof typeof roleLandingRegistry;

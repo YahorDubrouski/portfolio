@@ -17,6 +17,7 @@ import { localizedPath } from '../i18n/paths';
 import { getSiteTranslations, type SiteTranslations } from '../i18n/translations/site';
 import type { Locale } from '../i18n/locales';
 import { buildPersonJsonLd, getSiteOrigin } from '../data/seo';
+import { emailContactHref } from '../data/contactLinks';
 
 interface Props {
     locale: Locale;
@@ -33,7 +34,7 @@ const integrationCategories = getHomeIntegrationCategories().map((category) => (
     systems: category.systems,
 }));
 
-const telegramUrl = 'https://t.me/YahorDubrouski';
+const contactHref = emailContactHref;
 const projectsHref = localizedPath('/projects', locale);
 const certificatesHref = localizedPath('/certificates', locale);
 const integrationsHref = localizedPath('/integrations', locale);
@@ -60,7 +61,7 @@ const personJsonLd = siteOrigin ? buildPersonJsonLd(siteOrigin) : undefined;
         photoAlt="Yahor Dubrouski"
     >
         <div slot="actions" class="flex flex-wrap items-center gap-4">
-            <CTAButton href={telegramUrl} label={t.home.heroCtaTelegram} />
+            <CTAButton href={contactHref} label={t.home.heroCtaEmail} />
             <a href={projectsHref} class="text-sm font-semibold text-accent hover:text-accent-hover">
                 {t.home.heroCtaProjects} →
             </a>
@@ -123,7 +124,7 @@ const personJsonLd = siteOrigin ? buildPersonJsonLd(siteOrigin) : undefined;
     <HomeClosingCta
         title={t.home.closingTitle}
         body={t.home.closingBody}
-        telegramHref={telegramUrl}
-        telegramLabel={t.home.heroCtaTelegram}
+        telegramHref={contactHref}
+        telegramLabel={t.home.heroCtaEmail}
     />
 </BaseLayout>

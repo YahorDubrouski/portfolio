@@ -56,7 +56,7 @@ const reviewRecords: Review[] = [
         source: 'Upwork',
         clientType: 'AWS DevOps client',
         authorRole: 'Upwork client',
-        roles: ['devops', 'backend'],
+        roles: ['devops', 'backend', 'solution-architect'],
         quote:
             'Yahor has an exceptional depth of understanding in DevOps and cloud infrastructure, combining strong technical expertise with a clear business mindset. He works seamlessly with both engineering teams and business stakeholders, translating complex infrastructure goals into reliable, scalable outcomes. He is a proactive communicator. His ability to identify improvement opportunities, streamline processes, and proactively solve problems makes him stand out as a trusted partner rather than just a contractor. I am extremely pleased that I picked Yahor to work with us. In a sea of Upwork talent, he truly stands out. I will not hesitate to hire him again for our future DevOps needs as we scale. If you are looking for a DevOps professional who delivers enterprise-level results with genuine commitment and care, Yahor is the person you want on your team.',
         homeExcerpt:
@@ -81,7 +81,7 @@ const reviewRecords: Review[] = [
         source: 'LinkedIn',
         clientType: 'B2B Growth & Demand Generation',
         authorRole: 'Alexander Zhivitsky',
-        roles: ['backend', 'devops', 'full-stack'],
+        roles: ['backend', 'devops', 'full-stack', 'solution-architect'],
         quote:
             'I had the pleasure of working with Yahor while collaborating between marketing and engineering teams.\n\nWhat I especially value about Yahor is that he is not just a strong backend engineer, but a technical specialist who understands business goals, marketing needs, and product impact. He is able to translate unclear business requirements into concrete technical solutions, ask the right questions, and find practical ways to move things forward.\n\nWe worked together on topics related to tracking, integrations, automation, data accuracy, and technical support for marketing processes. Yahor consistently demonstrated strong ownership, attention to detail, and the ability to investigate complex problems across different systems.\n\nHe combines deep Laravel/backend expertise with DevOps thinking, API integration skills, and a strong understanding of how technical decisions affect business results. He is also proactive in improving processes, documentation, and communication between teams.\n\nI would confidently recommend Yahor for senior engineering, technical lead, solutions engineering, or DevOps-oriented roles. He is the kind of person who can take responsibility for complex technical areas and help both technical and non-technical teams achieve better results.',
         homeExcerpt:
@@ -127,7 +127,7 @@ const reviewRecords: Review[] = [
         source: 'LinkedIn',
         clientType: 'Adobe Commerce Architect',
         authorRole: 'Artemii Karkusha',
-        roles: ['backend', 'full-stack'],
+        roles: ['backend', 'full-stack', 'solution-architect'],
         quote:
             'I worked with Egor for over a year. He is a professional in his field, who constantly hones his skills and adds new ones. He was very active in the company. Likewise, he introduced new things to improve the quality of products. Furthermore, he is a great mentor and student. It was comfortable to communicate with him. He knows how to explain the task, the problem, the functionality made in very simple words. He loves and knows how to give a presentation for many people and knows how to present this information to any people. For him, a word qualitatively is not just words in the vocabulary, but one of the points to which he always strives. His code and all his tasks have always been performed with excellent quality. He always thinks over the smallest details.',
         featured: false,

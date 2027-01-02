@@ -28,6 +28,12 @@ const pages = [
     '/hire/full-stack/integrations',
     '/hire/full-stack/certificates',
     '/hire/ai-automation',
+    '/hire/solution-architect',
+    '/hire/solution-architect/projects',
+    '/hire/solution-architect/outcomes',
+    '/hire/solution-architect/reviews',
+    '/hire/solution-architect/integrations',
+    '/hire/solution-architect/certificates',
     '/ru',
     '/ru/projects',
 ];
@@ -317,6 +323,26 @@ test('full stack hire landing and scoped navigation', async ({ page }) => {
     await page.getByRole('contentinfo').getByRole('link', { name: 'Certificates' }).click();
     await expect(page).toHaveURL(/\/hire\/full-stack\/certificates/);
     await expect(page.getByRole('heading', { name: 'Full stack certificates' })).toBeVisible();
+});
+
+test('solution architect hire landing and scoped navigation', async ({ page }) => {
+    await page.goto('/hire/solution-architect');
+    await expect(page.getByRole('heading', { name: /Design and deliver AWS architecture/i })).toBeVisible();
+    await expect(page.getByRole('main').getByRole('link', { name: 'Contact me' }).first()).toHaveAttribute(
+        'href',
+        'mailto:yahordubrouski@gmail.com',
+    );
+
+    await page.getByRole('contentinfo').getByRole('link', { name: 'Projects' }).click();
+    await expect(page).toHaveURL(/\/hire\/solution-architect\/projects/);
+    await expect(page.getByRole('heading', { name: 'Solution architect projects' })).toBeVisible();
+
+    await page.getByRole('banner').getByRole('link', { name: 'Yahor Dubrouski' }).click();
+    await expect(page).toHaveURL(/\/hire\/solution-architect\/?$/);
+
+    await page.getByRole('contentinfo').getByRole('link', { name: 'Certificates' }).click();
+    await expect(page).toHaveURL(/\/hire\/solution-architect\/certificates/);
+    await expect(page.getByRole('heading', { name: 'Solution architect certificates' })).toBeVisible();
 });
 
 test('devops hire context scopes outcomes navigation', async ({ page }) => {
